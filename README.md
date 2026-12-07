@@ -141,12 +141,12 @@ masukan jumlah kendaraan
 ```
 ## Dokumen Proyek
 
-- ![usulan-masalah](docs/usulan-masalah.md)
-- ![rancangan](docs/rancangan.md)
-- ![catatan-proses](docs/catatan-proses.md)
-- ![Pengujian](docs/Pengujian.pdf)
-- ![Laporan](docs/laporan.pdf)
-- ![penggunaan-ai](docs/penggunaan-ai.md)
+- [usulan-masalah](docs/usulan-masalah.md)
+- [rancangan](docs/rancangan.md)
+- [catatan-proses](docs/catatan-proses.md)
+- [Pengujian](docs/Pengujian.pdf)
+- [Laporan](docs/laporan.pdf)
+- [penggunaan-ai](docs/penggunaan-ai.md)
 
 ## Link Video Presentasi 
 
