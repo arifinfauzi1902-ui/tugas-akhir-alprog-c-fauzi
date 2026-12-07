@@ -1,6 +1,6 @@
 ### flowchart
    
-![Flowchart Guesthouse & Travel Management System](images/flowchart.png)
+![Flowchart Guesthouse & Travel Management System](images/Flowchart.png)
 
 ### rancangan struct
 struct Reservasi {

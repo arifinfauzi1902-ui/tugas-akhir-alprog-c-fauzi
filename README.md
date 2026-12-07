@@ -58,6 +58,7 @@ Array of struct{
 }
 
 sorting {
+    
     main.c
     urutkanReservasi();     // metode section sort yang mengurutkan data reservasi dari tanggal awal ke paling akhir 
 }
@@ -140,16 +141,16 @@ masukan jumlah kendaraan
 ```
 ## Dokumen Proyek
 
-![usulan-masalah](docs/usulan-masalah.md)
-![rancangan](docs/rancangan.md)
-![catatan-proses](docs/catatan-proses.md)
-![Pengujian](docs/Pengujian.pdf)
-![Laporan](docs/laporan.pdf)
-![penggunaan-ai](docs/penggunaan-ai.md)
+- ![usulan-masalah](docs/usulan-masalah.md)
+- ![rancangan](docs/rancangan.md)
+- ![catatan-proses](docs/catatan-proses.md)
+- ![Pengujian](docs/Pengujian.pdf)
+- ![Laporan](docs/laporan.pdf)
+- ![penggunaan-ai](docs/penggunaan-ai.md)
 
 ## Link Video Presentasi 
 
-! [Klik untuk menonton](https://youtu.be/EbTCHv-jZDM?si=jCv5TnQ6j0jBsqo2)
+![Klik untuk menonton](https://youtu.be/EbTCHv-jZDM?si=jCv5TnQ6j0jBsqo2)
 
 ## Batasan Program
 - Berbasis bahasa C
