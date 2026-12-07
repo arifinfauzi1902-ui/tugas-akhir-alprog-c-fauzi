@@ -150,7 +150,7 @@ masukan jumlah kendaraan
 
 ## Link Video Presentasi 
 
-![Klik untuk menonton](https://youtu.be/EbTCHv-jZDM?si=jCv5TnQ6j0jBsqo2)
+[Klik untuk menonton](https://youtu.be/EbTCHv-jZDM?si=jCv5TnQ6j0jBsqo2)
 
 ## Batasan Program
 - Berbasis bahasa C
